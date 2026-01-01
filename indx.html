@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Exemplo HTML, CSS e JavaScript</title>
+
+    <!-- CSS -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #1e293b;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .caixa {
+            background-color: #0f172a;
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        button {
+            margin: 10px;
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            border: none;
+            border-radius: 5px;
+        }
+
+        .add {
+            background-color: #22c55e;
+        }
+
+        .sub {
+            background-color: #ef4444;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HTML -->
+    <div class="caixa">
+        <h1>Contador</h1>
+        <h2 id="numero">0</h2>
+
+        <button class="add" onclick="somar()">+</button>
+        <button class="sub" onclick="subtrair()">-</button>
+    </div>
+
+    <!-- JavaScript -->
+    <script>
+        let valor = 0;
+
+        function somar() {
+            valor++;
+            document.getElementById("numero").innerText = valor;
+        }
+
+        function subtrair() {
+            valor--;
+            document.getElementById("numero").innerText = valor;
+        }
+    </script>
+
+</body>
+</html>
